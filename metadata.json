@@ -1,0 +1,5 @@
+{
+  "name": "Math Runner: Scholastic Edition",
+  "description": "An educational math runner game where players solve arithmetic problems on the fly to grow their number and defeat the final boss.",
+  "requestFramePermissions": []
+}
